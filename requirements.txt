@@ -1,0 +1,7 @@
+streamlit
+pandas
+sqlalchemy
+plotly
+python-dotenv
+passlib[bcrypt]
+python-dateutil
